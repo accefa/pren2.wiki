@@ -32,5 +32,3 @@ WLAN IP: 192.168.0.3
 LAN IP: 192.168.1.3
 
 Benutzer: "root"
-
-Passwort: "1234"
