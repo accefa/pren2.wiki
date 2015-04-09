@@ -11,3 +11,9 @@ Pyhton API: http://www.tutorialspoint.com/python/index.htm
 
 # Java Entwicklungsumgebung
 Eclipse + Maven Plugin
+
+
+# Python Service PREN
+Anleitung: https://bbs.archlinux.org/viewtopic.php?id=174773
+systemctl stop pren.service
+systemctl start pren.service
