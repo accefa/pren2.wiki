@@ -19,3 +19,18 @@ Anleitung: https://bbs.archlinux.org/viewtopic.php?id=174773
 systemctl stop pren.service
 
 systemctl start pren.service
+
+
+# Rasperry Verbindung
+
+WLAN: "JohoPrivat"
+
+Passwort: "BrunoJoho"
+
+WLAN IP: 192.168.0.3
+
+LAN IP: 192.168.1.3
+
+Benutzer: "root"
+
+Passwort: "1234"
