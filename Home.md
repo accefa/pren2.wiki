@@ -20,6 +20,7 @@ systemctl stop pren.service
 
 systemctl start pren.service
 
+Hier ist beschrieben wie man das working directory anpasst: http://stackoverflow.com/questions/13069634/python-daemon-and-systemd-service
 
 # Rasperry Verbindung
 
